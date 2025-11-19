@@ -17,7 +17,7 @@ export default function App() {
       <WhyUsHomePage />
       <div className="w-full flex flex-col mt-10 p-5 justify-center items-center
       bg-neutral-200 dark:bg-slate-900">
-        <span className="text-2xl font-montserrat">Explore nossas Casas</span>
+        <span className="text-3xl font-poppins text-slate-700 dark:text-white">Explore nossas Casas</span>
         <div className=" mt-10">
           <Carousel>
             <CarouselContent className="h-[20rem] w-full sm:w-[60rem]">

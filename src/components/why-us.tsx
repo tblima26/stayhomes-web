@@ -2,7 +2,7 @@ export default function WhyUsHomePage() {
   return (
     <div className="w-[20rem] w-full  justify-center">
       <div className="flex items-center justify-center">
-        <span className="sm:text-2xl text-xl mb-[3rem] sm:mb-[6rem] font-montserrat">
+        <span className="sm:text-5xl text-xl mb-[3rem] sm:mb-[6rem] font-poppins text-slate-700 dark:text-white">
           POR QUE NÓS?
         </span>
       </div>

@@ -1,13 +1,13 @@
+import MetricCounter from "@/components/about/metric-counter"
 import ProgressBar from "@/components/about/progress-bar"
 import Header from "@/components/banner/header"
 import { ElementGrid } from "@/components/element-grid"
-import { Progress } from "@/components/ui/progress"
-
+import { Button } from "@/components/ui/button"
 import Link from "next/link"
 
 export default function About() {
   return (
-    <div className="w-full">
+    <div className="w-full mb-[2rem] mb-[10rem]">
       <Header title="Sobre" />
       <ElementGrid.Root>
         <ElementGrid.Span1>
@@ -72,19 +72,45 @@ export default function About() {
         <ElementGrid.Span1>
           <ElementGrid.Root>
             <ElementGrid.Span1>
-              <div>teste</div>
+              <MetricCounter text="Avaliações Positivas" value={96} />
             </ElementGrid.Span1>
             <ElementGrid.Span1>
-              <div>teste</div>
+              <div className="mr-[1rem] sm:mr-[20rem]">
+                <MetricCounter
+                  text="Obras em Andamento"
+                  value={9}
+                  hasOpperation
+                />
+              </div>
             </ElementGrid.Span1>
             <ElementGrid.Span1>
-              <div>teste</div>
+              <MetricCounter text="Cidades" value={14} />
             </ElementGrid.Span1>
             <ElementGrid.Span1>
-              <div>teste</div>
+              <div className="mr-[1rem] sm:mr-[20rem]">
+                <MetricCounter text="Parceiros" value={76} />
+              </div>
             </ElementGrid.Span1>
+            <div
+              className="block sm:hidden col-span-2 bg-[url('/images/projects-skills.jpg')] rounded-l-3xl sm:rounded-3xl bg-cover bg-top 
+          w-full h-[11rem]"
+            />
           </ElementGrid.Root>
         </ElementGrid.Span1>
+        <ElementGrid.Span2>
+          <div className="relative w-[20rem] sm:w-[100rem] h-[11rem] sm:h-[14rem] flex items-center justify-center col-span-2 mx-auto shadow-2xl">
+            <div className="absolute inset-0 bg-[url('/images/contract-us.jpg')] bg-cover bg-top brightness-50 rounded-xl sm:rounded-3xl" />
+            <div className="relative font-thin text-white flex flex-col items-center justify-center px-4 gap-6 font-poppins">
+              <div className="text-[0.7rem] sm:text-base">Garanta sua estadia!</div>
+              <div className="text-base sm:text-4xl font-semibold ">Casas modernas e prontas para sua melhor temporada.</div>
+              <div>
+                <Button asChild>
+                  <Link href="/contactus"> Saiba mais </Link>
+                </Button>
+              </div>
+            </div>
+          </div>
+        </ElementGrid.Span2>
       </ElementGrid.Root>
     </div>
   )

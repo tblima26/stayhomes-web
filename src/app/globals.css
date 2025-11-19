@@ -1,5 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&display=swap');
 
 @import "tailwindcss";
 @import "tw-animate-css";
@@ -7,8 +9,11 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
+  --font-cinzel: "Cinzel Decorative", serif;
   --font-poppins: "Poppins", sans-serif;
   --font-lato: "Lato", sans-serif;
+  --font-montserrat: "Montserrat", sans-serif;
+
 
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);

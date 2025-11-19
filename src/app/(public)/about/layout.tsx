@@ -4,7 +4,7 @@ export default function AboutLayout({
   children: React.ReactNode;
 }>) {
   return (
-   <div className="flex">
+   <div>
     {children}
    </div>
   );
