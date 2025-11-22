@@ -12,14 +12,17 @@ export default function About() {
       <ElementGrid.Root>
         <ElementGrid.Span1>
           <div
-            className="bg-[url('/images/smarthouse-about.jpg')] rounded-r-3xl sm:rounded-3xl bg-cover bg-top 
-          w-full sm:w-[45rem] h-[18rem] sm:h-[35rem] ml-0 sm:ml-[10rem]"
+            className="bg-[url('/images/smarthouse-about.jpg')] rounded-r-3xl 
+            sm:rounded-3xl bg-cover bg-top 
+          w-full sm:w-[40rem] h-[18rem] sm:h-[35rem] ml-0 sm:ml-[8rem]"
           />
         </ElementGrid.Span1>
         <ElementGrid.Span1>
-          <div className="flex flex-col mr-[1rem] sm:mr-[20rem] gap-6 sm:gap-10 justify-center h-full">
+          <div className="flex flex-col mr-[1rem] xl:mr-[10rem] sm:mr-[2rem] gap-6 sm:gap-10 justify-center h-full">
             <div className="text-base sm:text-6xl font-poppins font-semibold">
-              <div className="text-[0.6rem] sm:text-2xl">Sobre nós</div>
+              <div className="text-[0.6rem] sm:text-xl md:text-2xl/">
+                Sobre nós
+              </div>
               Sempre faremos o nosso melhor!
             </div>
             <div className=" hidden sm:block indent-10 font-poppins text-xl text-justify">
@@ -98,11 +101,15 @@ export default function About() {
           </ElementGrid.Root>
         </ElementGrid.Span1>
         <ElementGrid.Span2>
-          <div className="relative w-[20rem] sm:w-[100rem] h-[11rem] sm:h-[14rem] flex items-center justify-center col-span-2 mx-auto shadow-2xl">
+          <div className="relative w-[20rem] sm:w-[70rem] h-[11rem] sm:h-[14rem] flex items-center justify-center col-span-2 mx-auto shadow-2xl">
             <div className="absolute inset-0 bg-[url('/images/contract-us.jpg')] bg-cover bg-top brightness-50 rounded-xl sm:rounded-3xl" />
             <div className="relative font-thin text-white flex flex-col items-center justify-center px-4 gap-6 font-poppins">
-              <div className="text-[0.7rem] sm:text-base">Garanta sua estadia!</div>
-              <div className="text-base sm:text-4xl font-semibold ">Casas modernas e prontas para sua melhor temporada.</div>
+              <div className="text-[0.7rem] sm:text-base">
+                Garanta sua estadia!
+              </div>
+              <div className="text-base sm:text-4xl font-semibold ">
+                Casas modernas e prontas para sua melhor temporada.
+              </div>
               <div>
                 <Button asChild>
                   <Link href="/contactus"> Saiba mais </Link>

@@ -73,15 +73,15 @@ export default function Mission() {
         </ElementGrid.Span1>
       </ElementGrid.Root>
 
-      <div className="flex flex-col items-center justify-center ml-4 gap-10">
-        <div className="text-2xl text-slate-500 font-montserrat">
+      <div className="flex flex-col items-center justify-center ml-4 gap-10 mt-10 sm:mt-20">
+        <div className="text-4xl sm:text-6xl text-slate-500 font-lato  font-bold">
           Nossa Equipe
         </div>
-        <div className="text-[0.7rem] font-poppins text-justify indent-5">
+        <div className="text-[0.7rem] sm:text-2xl font-poppins text-justify indent-5 mx-10 sm:mx-20">
           Uma equipe dedicada, experiente e sempre pronta para apoiar cada etapa
           do trabalho.
         </div>
-        <ElementGrid.Root>
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-7">
           <ElementGrid.Span1>
             <CardMember
               path="/images/ceo.jpg"
@@ -111,7 +111,7 @@ export default function Mission() {
               jobTitle="Colaboradora"
             />
           </ElementGrid.Span1>
-        </ElementGrid.Root>
+        </div>
       </div>
     </div>
   )
