@@ -16,26 +16,9 @@ export default function MainMenu() {
       <NavigationMenu>
         <NavigationMenuList>
           <NavigationMenuItem>
-            <NavigationMenuTrigger>Home</NavigationMenuTrigger>
-            <NavigationMenuContent>
-              <div className="grid grid-cols-2 w-[200px] md:w-[400px] lg:w-[500px] gap-3">
-                <NavigationMenuLink
-                  asChild
-                  className="row-span-3 bg-linear-to-t from-muted/20 to-muted flex items-center justify-center"
-                >
-                  <Link href="/">Home Page</Link>
-                </NavigationMenuLink>
-                <NavigationMenuLink asChild>
-                  <Link href="/">Link 1</Link>
-                </NavigationMenuLink>
-                <NavigationMenuLink asChild>
-                  <Link href="/">Link 2</Link>
-                </NavigationMenuLink>
-                <NavigationMenuLink asChild>
-                  <Link href="/">Link 3</Link>
-                </NavigationMenuLink>
-              </div>
-            </NavigationMenuContent>
+            <NavigationMenuLink asChild>
+              <Link href="/">Home</Link>
+            </NavigationMenuLink>
           </NavigationMenuItem>
           <NavigationMenuItem>
             <NavigationMenuLink asChild>
@@ -50,11 +33,6 @@ export default function MainMenu() {
           <NavigationMenuItem>
             <NavigationMenuLink asChild>
               <Link href="/services">Serviços</Link>
-            </NavigationMenuLink>
-          </NavigationMenuItem>
-          <NavigationMenuItem>
-            <NavigationMenuLink asChild>
-              <Link href="/inovation">Inovação & Conforto</Link>
             </NavigationMenuLink>
           </NavigationMenuItem>
           <NavigationMenuItem>

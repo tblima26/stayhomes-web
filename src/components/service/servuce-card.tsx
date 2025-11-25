@@ -15,28 +15,34 @@ export default function ServiceCard({
 }: ServiceCardProps) {
   return (
     <div
-      className=" col-span-1 flex flex-col  items-center rounded 
-    mx-[1rem] sm:mx-[10rem] h-[21rem] w-[10rem]"
+      className="col-span-1 flex flex-col items-center rounded-lg 
+  h-[20rem] w-[10rem] sm:h-[26rem] sm:w-[14rem] relative bg-background dark:bg-background"
     >
-      <div className="h-[7rem] w-[7rem] sm:h-[12rem] sm:w-[12rem]  border-2 dark:border-white border-slate-900 ">
+      {/* Metade de cima (imagem) */}
+      <div className="h-1/2 w-full overflow-hidden rounded-t-lg border border-slate-300 dark:border-white">
         <img
           src={`/images/service/${img}`}
           alt="Serviço"
-          className="h-full w-full object-cover"
+          className="h-full w-full object-cover object-center"
         />
       </div>
+
+      {/* Ícone central entre as duas partes */}
       <div
-        className=" transform -translate-y-1/2 rounded-full p-3
-       border-2 dark:border-white border-slate-900 bg-background dark:bg-background"
+        className="absolute top-1/2 transform -translate-y-1/2 
+    bg-background dark:bg-background rounded-full p-3 shadow 
+    border-2 border-slate-300 dark:border-white"
       >
-        <Icon className="h-5 w-auto" />
+        <Icon className="h-6 w-6" />
       </div>
+
+      {/* Metade de baixo (texto) */}
       <div
-        className="flex flex-col items-center justify-between h-full w-full
-      border-2 dark:border-white border-slate-900 transform -translate-y-1/2"
+        className="h-1/2 w-full flex flex-col items-center justify-center 
+    px-3 text-center rounded-b-lg border border-slate-300 dark:border-white"
       >
-        <div>{title}</div>
-        <div className="text-[0.7rem]">{text}</div>
+        <div className="text-sm font-semibold mb-1">{title}</div>
+        <div className="text-xs">{text}</div>
       </div>
     </div>
   )

@@ -31,7 +31,6 @@ export default function LogoDrower() {
               <Link href="/about">Sobre</Link>
               <Link href="/mission">Missão</Link>
               <Link href="/services">Serviços</Link>
-              <Link href="/inovation">Inovação & Conforto</Link>
               <Link href="/houses">Hospedagens</Link>
               <Link href="/contactus">Fale Conosco</Link>
             </div>
