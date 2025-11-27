@@ -39,10 +39,10 @@ export default function ServiceCard({
       {/* Metade de baixo (texto) */}
       <div
         className="h-1/2 w-full flex flex-col items-center justify-center 
-    px-3 text-center rounded-b-lg border border-slate-300 dark:border-white"
+    px-3 text-center rounded-b-lg border gap-y-3 border-slate-300 dark:border-white"
       >
-        <div className="text-sm font-semibold mb-1">{title}</div>
-        <div className="text-xs">{text}</div>
+        <div className="text-sm sm:text-xl font-semibold mb-1">{title}</div>
+        <div className="text-xs ">{text}</div>
       </div>
     </div>
   )

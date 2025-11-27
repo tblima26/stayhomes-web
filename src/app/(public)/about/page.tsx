@@ -14,7 +14,7 @@ export default function About() {
           <div
             className="bg-[url('/images/smarthouse-about.jpg')] rounded-r-3xl 
             sm:rounded-3xl bg-cover bg-top 
-          w-full sm:w-[40rem] h-[18rem] sm:h-[35rem] ml-0 sm:ml-[8rem]"
+          w-full sm:w-[45rem] h-[18rem] sm:h-[35rem] ml-0 sm:ml-[8rem]"
           />
         </ElementGrid.Span1>
         <ElementGrid.Span1>
@@ -101,7 +101,8 @@ export default function About() {
           </ElementGrid.Root>
         </ElementGrid.Span1>
         <ElementGrid.Span2>
-          <div className="relative w-[20rem] sm:w-[70rem] h-[11rem] sm:h-[14rem] flex items-center justify-center col-span-2 mx-auto shadow-2xl">
+          <div className="relative w-[20rem] sm:w-[70rem] md:w-[90rem] h-[11rem] sm:h-[14rem] 
+          flex items-center justify-center col-span-2 mx-auto shadow-2xl">
             <div className="absolute inset-0 bg-[url('/images/contract-us.jpg')] bg-cover bg-top brightness-50 rounded-xl sm:rounded-3xl" />
             <div className="relative font-thin text-white flex flex-col items-center justify-center px-4 gap-6 font-poppins">
               <div className="text-[0.7rem] sm:text-base">

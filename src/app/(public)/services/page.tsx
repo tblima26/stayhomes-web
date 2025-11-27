@@ -13,7 +13,6 @@ import {
   Cpu,
   Headset,
   Leaf,
-  Sparkle,
   Sparkles,
   Wallet,
   Waves,
@@ -23,20 +22,19 @@ import {
 
 export default function Services() {
   return (
-    <div className="w-full mb-[2rem] sm:mb-[10rem]">
-      <Header title="Serviços" />
-      <div className="mx-[1rem] sm:mx-[15rem] flex flex-col my-6 items-center">
+    <div className="w-full">      
+      <div className="mx-[1rem] sm:mx-[15rem] md:mx-[25rem] flex flex-col my-6 items-center justify-center">
         <div className="font-cinzel text-3xl sm:text-5xl p-5">
           Nossos Serviços
         </div>
-        <div className="text-justify indent-5 font-poppins mx-[1rem] sm:mx-[5rem]">
+        <div className="text-justify indent-5 font-poppins mx-[1rem] sm:mx-[5rem] md:mx-[15rem]">
           A StayHomes entrega conforto completo para executivos em viagem. As
           casas chegam prontas para morar, com automação total, carro elétrico
           incluso e assistência diária para compras e refeições. O morador só
           precisa entrar e viver.
         </div>
       </div>
-      <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 mx-[1rem] sm:mx-[15rem] gap-5">
+      <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 mx-[1rem] sm:mx-[15rem] md:mx-[25rem] gap-5">
         <ElementGrid.Span1>
           <ServiceCard
             icon={Sparkles}
@@ -103,47 +101,100 @@ export default function Services() {
         </ElementGrid.Span1>
       </div>
       <ServiceContact />
+      <div className="w-full flex items-center justify-center my-8">
+        <div className=" w-[20rem] sm:w-[40rem] md:w-[50rem] flex flex-col p-6 border-2 justify-center rounded-2xl shadow-2xl font-poppins">
+          <div className="flex gap-3 text-xl font-lato ">
+            <p className="font-bold ">
+              <Sparkles className="fill-current" />
+            </p>
+            <p>Perguntas Frequentes</p>
+          </div>
+          <Separator className="my-6" />
+          <Accordion type="single" collapsible className="w-full">
+            <AccordionItem value="item-1" className="space-y-3">
+              <AccordionTrigger className="py-3">
+                Preciso assinar contrato para alugar uma casa da StayHomes?
+              </AccordionTrigger>
+              <AccordionContent className="text-justify" >
+                <p>
+                  Sim. Trabalhamos com contrato formal para garantir total
+                  transparência e segurança para a empresa contratante e para o
+                  morador.
+                </p>
+              </AccordionContent>
+            </AccordionItem>
 
-      <div className="flex flex-col p-6 border-2 m-8 rounded-2xl shadow-2xl font-poppins">
-        <div className="flex gap-3 text-xl font-lato ">
-          <p className="font-bold ">
-            <Sparkles className="fill-current" />
-          </p>
-          <p>Perguntas Frequentes</p>
+            <AccordionItem value="item-2" className="space-y-3">
+              <AccordionTrigger className="py-3">
+                Quais custos estão incluídos no valor do aluguel?
+              </AccordionTrigger>
+              <AccordionContent className="text-justify">
+                <p>
+                  Todos os principais custos estão inclusos: energia, internet,
+                  manutenção, limpeza e uso do carro elétrico.
+                </p>
+                <p>Não há contas extras mensais comuns para o morador.</p>
+              </AccordionContent>
+            </AccordionItem>
+
+            <AccordionItem value="item-3" className="space-y-3">
+              <AccordionTrigger className="py-3">
+                Como funciona o carro elétrico?
+              </AccordionTrigger>
+              <AccordionContent className="text-justify">
+                <p>
+                  O carro faz parte da locação: ele já estará carregado quando
+                  você chegar e a recarga é realizada pela StayHomes. Você só
+                  precisa dirigir quando precisar.
+                </p>
+              </AccordionContent>
+            </AccordionItem>
+
+            <AccordionItem value="item-4" className="space-y-3">
+              <AccordionTrigger className="py-3">
+                Posso pedir serviços como compras, comida ou limpeza?
+              </AccordionTrigger>
+              <AccordionContent className="text-justify">
+                <p>
+                  Sim! Temos um atendimento diário para pedidos: você pode
+                  solicitar compras, refeições ou outros serviços via app, voz
+                  ou telefone.
+                </p>
+                <p>Cuidamos de tudo para você.</p>
+              </AccordionContent>
+            </AccordionItem>
+
+            <AccordionItem value="item-5" className="space-y-3">
+              <AccordionTrigger className="py-3">
+                E se eu precisar sair antes do final do contrato?
+              </AccordionTrigger>
+              <AccordionContent className="text-justify">
+                <p>
+                  Depende dos termos acordados no seu contrato. Entre em contato
+                  com nosso time para explicarmos as opções de rescisão, aviso
+                  prévio e possíveis taxas.
+                </p>
+              </AccordionContent>
+            </AccordionItem>
+
+            <AccordionItem value="item-6" className="space-y-3">
+              <AccordionTrigger className="py-3">
+                As casas são 100% automatizadas?
+              </AccordionTrigger>
+              <AccordionContent className="text-justify">
+                <p>
+                  Sim. Todas as casas da StayHomes têm automação completa:
+                  controle de luz, ar condicionado, cortinas, áudio, televisão e
+                  muito mais.
+                </p>
+                <p>
+                  Tudo pode ser controlado por voz ou celular para garantir
+                  conforto total.
+                </p>
+              </AccordionContent>
+            </AccordionItem>
+          </Accordion>
         </div>
-        <Separator className="my-6" />
-        <Accordion
-          type="single"
-          collapsible
-          defaultValue="null"
-          className="flex flex-col text-justify gap-9"
-        >
-          <AccordionItem value="item-1" className="space-y-3 ">
-            <AccordionTrigger>
-              Preciso assinar contrato para alugar uma casa da StayHomes?
-            </AccordionTrigger>
-            <AccordionContent>
-              <p>
-                Sim. Trabalhamos com contrato formal para garantir total
-                transparência e segurança para a empresa contratante e para o
-                morador.
-              </p>
-            </AccordionContent>
-          </AccordionItem>
-
-          <AccordionItem value="item-2" className="space-y-3">
-            <AccordionTrigger>
-              Quais custos estão incluídos no valor do aluguel?
-            </AccordionTrigger>
-            <AccordionContent>
-              <p>
-                Todos os principais custos estão inclusos: energia, internet,
-                manutenção, limpeza e uso do carro elétrico.
-              </p>
-              <p>Não há contas extras mensais comuns para o morador.</p>
-            </AccordionContent>
-          </AccordionItem>
-        </Accordion>
       </div>
     </div>
   )
