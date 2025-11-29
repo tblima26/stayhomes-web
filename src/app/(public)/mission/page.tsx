@@ -8,8 +8,8 @@ export default function Mission() {
       <Header title="Missão" />
       <ElementGrid.Root>
         <ElementGrid.Span1>
-          <div className="flex flex-col ml-[1rem] sm:ml-[10rem] gap-y-6 sm:gap-20 p-1 sm:p-6 font-poppins">
-            <div className="font-semibold text-xl sm:text-4xl  text-slate-700">
+          <div className="flex flex-col ml-[1rem] xl:ml-[10rem] gap-y-6 xl:gap-20 p-1 xl:p-6 font-poppins">
+            <div className="font-semibold text-xl xl:text-4xl  text-slate-700">
               Nossa Missão
             </div>
             <div className="hidden sm:block text-3xl md:text-xl indent-10 text-justify">
@@ -30,12 +30,12 @@ export default function Mission() {
         </ElementGrid.Span1>
         <ElementGrid.Span1>
           <div
-            className="bg-[url('/images/mission.jpg')] rounded-l-3xl sm:rounded-3xl bg-cover bg-center 
-          w-full sm:w-[45rem] h-[14rem] sm:h-[35rem]"
+            className="bg-[url('/images/mission.jpg')] rounded-l-3xl xl:rounded-3xl bg-cover bg-center 
+          w-full xl:w-[45rem] h-[14rem] xl:h-[35rem]"
           />
         </ElementGrid.Span1>
         <ElementGrid.Span1>
-          <div className="h-[14rem] sm:h-[30rem] w-full">
+          <div className="h-[14rem] xl:h-[30rem] w-full">
             <video
               src="/videos/cleaner.mp4"
               autoPlay
@@ -47,7 +47,7 @@ export default function Mission() {
           </div>
         </ElementGrid.Span1>
         <ElementGrid.Span1>
-          <div className="flex flex-col mr-[1rem] sm:mr-[10rem] gap-y-6 sm:gap-20 p-1 sm:p-6">
+          <div className="flex flex-col mr-[1rem] xl:mr-[10rem] gap-y-6 xl:gap-20 p-1 xl:p-6">
             <div
               className="hidden sm:block indent-10 font-montserrat italic md:text-2xl text-justify 
             text-3xl "
@@ -62,8 +62,8 @@ export default function Mission() {
               “A produtividade de um trabalho não é responsabilidade do
               trabalhador, mas do gerente.”
             </div>
-            <div className="flex justify-between font-poppins font font-semibold text-[0.7rem] sm:text-xl">
-              <div className="hidden sm:block">
+            <div className="flex justify-between font-poppins font font-semibold text-[0.7rem] xl:text-xl">
+              <div className="hidden xl:block">
                 Peter Drucker, The Practice of Management
               </div>
               <div className="block sm:hidden">Peter Drucker</div>
@@ -73,15 +73,15 @@ export default function Mission() {
         </ElementGrid.Span1>
       </ElementGrid.Root>
 
-      <div className="flex flex-col items-center justify-center ml-4 gap-10 mt-10 sm:mt-20">
-        <div className="text-4xl sm:text-6xl text-slate-500 font-lato  font-bold">
+      <div className="flex flex-col items-center justify-center ml-4 gap-10 mt-10 xl:mt-20">
+        <div className="text-4xl xl:text-6xl text-slate-500 font-lato  font-bold">
           Nossa Equipe
         </div>
-        <div className="text-[0.7rem] sm:text-2xl font-poppins text-justify indent-5 mx-10 sm:mx-20">
+        <div className="text-[0.7rem] xl:text-2xl font-poppins text-justify indent-5 mx-10 xl:mx-20">
           Uma equipe dedicada, experiente e sempre pronta para apoiar cada etapa
           do trabalho.
         </div>
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-7">
+        <div className="grid grid-cols-2 xl:grid-cols-4 gap-4 xl:gap-7">
           <ElementGrid.Span1>
             <CardMember
               path="/images/ceo.jpg"

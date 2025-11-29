@@ -7,20 +7,20 @@ import Link from "next/link"
 
 export default function About() {
   return (
-    <div className="w-full mb-[2rem] mb-[10rem]">
+    <div className="w-full mb-[2rem] xl:mb-[10rem]">
       <Header title="Sobre" />
       <ElementGrid.Root>
         <ElementGrid.Span1>
           <div
             className="bg-[url('/images/smarthouse-about.jpg')] rounded-r-3xl 
-            sm:rounded-3xl bg-cover bg-top 
-          w-full sm:w-[45rem] h-[18rem] sm:h-[35rem] ml-0 sm:ml-[8rem]"
+            xl:rounded-3xl bg-cover bg-top 
+          w-full xl:w-[45rem] h-[18rem] xl:h-[35rem] ml-0 xl:ml-[8rem]"
           />
         </ElementGrid.Span1>
         <ElementGrid.Span1>
-          <div className="flex flex-col mr-[1rem] xl:mr-[10rem] sm:mr-[2rem] gap-6 sm:gap-10 justify-center h-full">
-            <div className="text-base sm:text-6xl font-poppins font-semibold">
-              <div className="text-[0.6rem] sm:text-xl md:text-2xl/">
+          <div className="flex flex-col mr-[1rem] xl:mr-[2rem] xl:mr-[10rem] gap-6 xl:gap-10 justify-center h-full">
+            <div className="text-base xl:text-6xl font-poppins font-semibold">
+              <div className="text-[0.6rem] xl:text-xl md:text-2xl/">
                 Sobre nós
               </div>
               Sempre faremos o nosso melhor!
@@ -40,7 +40,7 @@ export default function About() {
               unem tecnologia, conforto e eficiência, sempre com cuidado e
               dedicação para oferecer o nosso melhor.
             </div>
-            <div className="text-xs sm:text-xl">
+            <div className="text-xs xl:text-xl">
               <Link
                 href="/contactus"
                 className=" py-1 px-3 rounded bg-slate-300 dark:bg-slate-700 
@@ -52,8 +52,8 @@ export default function About() {
           </div>
         </ElementGrid.Span1>
         <ElementGrid.Span1>
-          <div className="flex flex-col ml-[1rem] sm:ml-[10rem] gap-5">
-            <div className="text-2xl sm:text-4xl font-poppins font-semibold">
+          <div className="flex flex-col ml-[1rem] xl:ml-[10rem] gap-5">
+            <div className="text-2xl xl:text-4xl font-poppins font-semibold">
               Nossas habilidades
             </div>
             <div className="hidden sm:block font-poppins indent-10 text-xl indent-10 text-justify">
@@ -78,7 +78,7 @@ export default function About() {
               <MetricCounter text="Avaliações Positivas" value={96} />
             </ElementGrid.Span1>
             <ElementGrid.Span1>
-              <div className="mr-[1rem] sm:mr-[20rem]">
+              <div className="mr-[1rem] xl:mr-[20rem]">
                 <MetricCounter
                   text="Obras em Andamento"
                   value={9}
@@ -90,25 +90,25 @@ export default function About() {
               <MetricCounter text="Cidades" value={14} />
             </ElementGrid.Span1>
             <ElementGrid.Span1>
-              <div className="mr-[1rem] sm:mr-[20rem]">
+              <div className="mr-[1rem] xl:mr-[20rem]">
                 <MetricCounter text="Parceiros" value={76} />
               </div>
             </ElementGrid.Span1>
             <div
-              className="block sm:hidden col-span-2 bg-[url('/images/projects-skills.jpg')] rounded-l-3xl sm:rounded-3xl bg-cover bg-top 
+              className="block sm:hidden col-span-2 bg-[url('/images/projects-skills.jpg')] rounded-l-3xl xl:rounded-3xl bg-cover bg-top 
           w-full h-[11rem]"
             />
           </ElementGrid.Root>
         </ElementGrid.Span1>
         <ElementGrid.Span2>
-          <div className="relative w-[20rem] sm:w-[70rem] md:w-[90rem] h-[11rem] sm:h-[14rem] 
+          <div className="relative w-[20rem] xl:w-[70rem] md:w-[90rem] h-[11rem] xl:h-[14rem] 
           flex items-center justify-center col-span-2 mx-auto shadow-2xl">
-            <div className="absolute inset-0 bg-[url('/images/contract-us.jpg')] bg-cover bg-top brightness-50 rounded-xl sm:rounded-3xl" />
+            <div className="absolute inset-0 bg-[url('/images/contract-us.jpg')] bg-cover bg-top brightness-50 rounded-xl xl:rounded-3xl" />
             <div className="relative font-thin text-white flex flex-col items-center justify-center px-4 gap-6 font-poppins">
-              <div className="text-[0.7rem] sm:text-base">
+              <div className="text-[0.7rem] xl:text-base">
                 Garanta sua estadia!
               </div>
-              <div className="text-base sm:text-4xl font-semibold ">
+              <div className="text-base xl:text-4xl font-semibold ">
                 Casas modernas e prontas para sua melhor temporada.
               </div>
               <div>

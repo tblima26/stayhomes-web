@@ -23,18 +23,18 @@ import {
 export default function Services() {
   return (
     <div className="w-full">      
-      <div className="mx-[1rem] sm:mx-[15rem] md:mx-[25rem] flex flex-col my-6 items-center justify-center">
-        <div className="font-cinzel text-3xl sm:text-5xl p-5">
+      <div className="mx-[1rem] sm:mx-[15rem] xl:mx-[25rem]  flex flex-col my-6 items-center justify-center">
+        <div className="font-cinzel text-3xl xl:text-5xl p-5">
           Nossos Serviços
         </div>
-        <div className="text-justify indent-5 font-poppins mx-[1rem] sm:mx-[5rem] md:mx-[15rem]">
+        <div className="text-justify indent-5 font-poppins mx-[1rem]  ">
           A StayHomes entrega conforto completo para executivos em viagem. As
           casas chegam prontas para morar, com automação total, carro elétrico
           incluso e assistência diária para compras e refeições. O morador só
           precisa entrar e viver.
         </div>
       </div>
-      <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 mx-[1rem] sm:mx-[15rem] md:mx-[25rem] gap-5">
+      <div className="grid grid-cols-2 sm:grid-cols-3 xl:grid-cols-4 mx-[1rem] xl:mx-[10rem]  gap-5">
         <ElementGrid.Span1>
           <ServiceCard
             icon={Sparkles}
@@ -102,7 +102,7 @@ export default function Services() {
       </div>
       <ServiceContact />
       <div className="w-full flex items-center justify-center my-8">
-        <div className=" w-[20rem] sm:w-[40rem] md:w-[50rem] flex flex-col p-6 border-2 justify-center rounded-2xl shadow-2xl font-poppins">
+        <div className=" w-[20rem] sm:w-[40rem] xl:w-[50rem] flex flex-col p-6 border-2 justify-center rounded-2xl shadow-2xl font-poppins">
           <div className="flex gap-3 text-xl font-lato ">
             <p className="font-bold ">
               <Sparkles className="fill-current" />
