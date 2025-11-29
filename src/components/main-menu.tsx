@@ -47,34 +47,34 @@ export default function MainMenu() {
                   <Link href="/">Home Page</Link>
                 </NavigationMenuLink>
                 <NavigationMenuLink asChild>
-                  <Link href="/">Casa 1</Link>
+                  <Link href="/houses/1">Casa 1</Link>
                 </NavigationMenuLink>
                 <NavigationMenuLink asChild>
-                  <Link href="/">Casa 2</Link>
+                  <Link href="/houses/2">Casa 2</Link>
                 </NavigationMenuLink>
                 <NavigationMenuLink asChild>
-                  <Link href="/">Casa 3</Link>
+                  <Link href="/houses/3">Casa 3</Link>
                 </NavigationMenuLink>
                 <NavigationMenuLink asChild>
-                  <Link href="/">Casa 4</Link>
+                  <Link href="/houses/4">Casa 4</Link>
                 </NavigationMenuLink>
                 <NavigationMenuLink asChild>
-                  <Link href="/">Casa 5</Link>
+                  <Link href="/houses/5">Casa 5</Link>
                 </NavigationMenuLink>
                 <NavigationMenuLink asChild>
-                  <Link href="/">Casa 6</Link>
+                  <Link href="/houses/6">Casa 6</Link>
                 </NavigationMenuLink>
                 <NavigationMenuLink asChild>
-                  <Link href="/">Casa 7</Link>
+                  <Link href="/houses/7">Casa 7</Link>
                 </NavigationMenuLink>
                 <NavigationMenuLink asChild>
-                  <Link href="/">Casa 8</Link>
+                  <Link href="/houses/8">Casa 8</Link>
                 </NavigationMenuLink>
                 <NavigationMenuLink asChild>
-                  <Link href="/">Casa 9</Link>
+                  <Link href="/houses/9">Casa 9</Link>
                 </NavigationMenuLink>
                 <NavigationMenuLink asChild>
-                  <Link href="/">Casa 10</Link>
+                  <Link href="/houses/10">Casa 10</Link>
                 </NavigationMenuLink>
               </div>
             </NavigationMenuContent>
