@@ -11,7 +11,7 @@ export default async function CasaPage({ params }: CasaProps) {
   const house = data.houses.find((h) => h.id === Number(id))
 
   return (
-    <div className="flex justify-center items-center">
+    <div className="flex flex-col justify-center items-center">
       
       <h1>Casa selecionada: {id}</h1>
       <p>Banheiros: {house?.bathrooms}</p>
