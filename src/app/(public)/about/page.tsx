@@ -14,13 +14,13 @@ export default function About() {
           <div
             className="bg-[url('/images/smarthouse-about.jpg')] rounded-r-3xl 
             xl:rounded-3xl bg-cover bg-top 
-          w-full xl:w-[45rem] h-[18rem] xl:h-[35rem] ml-0 xl:ml-[8rem]"
+          w-full h-[18rem] xl:w-[45rem] sm:h-[35rem] ml-0 xl:ml-[8rem]"
           />
         </ElementGrid.Span1>
         <ElementGrid.Span1>
           <div className="flex flex-col mr-[1rem] xl:mr-[2rem] xl:mr-[10rem] gap-6 xl:gap-10 justify-center h-full">
-            <div className="text-base xl:text-6xl font-poppins font-semibold">
-              <div className="text-[0.6rem] xl:text-xl md:text-2xl/">
+            <div className="text-xl sm:text-3xl xl:text-6xl font-poppins font-semibold">
+              <div className="text-[0.6rem] xl:text-2xl sm:text-base">
                 Sobre nós
               </div>
               Sempre faremos o nosso melhor!
@@ -52,7 +52,7 @@ export default function About() {
           </div>
         </ElementGrid.Span1>
         <ElementGrid.Span1>
-          <div className="flex flex-col ml-[1rem] xl:ml-[10rem] gap-5">
+          <div className="flex flex-col ml-[1rem] sm:ml-[3rem] xl:ml-[10rem] gap-5">
             <div className="text-2xl xl:text-4xl font-poppins font-semibold">
               Nossas habilidades
             </div>
@@ -95,15 +95,17 @@ export default function About() {
               </div>
             </ElementGrid.Span1>
             <div
-              className="block sm:hidden col-span-2 bg-[url('/images/projects-skills.jpg')] rounded-l-3xl xl:rounded-3xl bg-cover bg-top 
+              className="block xl:hidden col-span-2 bg-[url('/images/projects-skills.jpg')] rounded-l-3xl xl:rounded-3xl bg-cover bg-top 
           w-full h-[11rem]"
             />
           </ElementGrid.Root>
         </ElementGrid.Span1>
         <ElementGrid.Span2>
-          <div className="relative w-[20rem] xl:w-[70rem] md:w-[90rem] h-[11rem] xl:h-[14rem] 
-          flex items-center justify-center col-span-2 mx-auto shadow-2xl">
-            <div className="absolute inset-0 bg-[url('/images/contract-us.jpg')] bg-cover bg-top brightness-50 rounded-xl xl:rounded-3xl" />
+          <div
+            className="relative w-[20rem] md:w-[40rem] xl:w-[70rem]  h-[12rem] xl:h-[18rem] 
+          flex items-center justify-center col-span-2 mx-auto shadow-2xl"
+          >
+            <div className="absolute inset-0 bg-[url('/images/contract-us.jpg')] bg-cover bg-center brightness-50 rounded-xl xl:rounded-3xl" />{" "}
             <div className="relative font-thin text-white flex flex-col items-center justify-center px-4 gap-6 font-poppins">
               <div className="text-[0.7rem] xl:text-base">
                 Garanta sua estadia!

@@ -23,7 +23,7 @@ import {
 export default function Services() {
   return (
     <div className="w-full">      
-      <div className="mx-[1rem] sm:mx-[15rem] xl:mx-[25rem]  flex flex-col my-6 items-center justify-center">
+      <div className="mx-[1rem] sm:mx-[5rem] xl:mx-[20rem]  flex flex-col my-6 items-center justify-center">
         <div className="font-cinzel text-3xl xl:text-5xl p-5">
           Nossos Serviços
         </div>
@@ -34,7 +34,7 @@ export default function Services() {
           precisa entrar e viver.
         </div>
       </div>
-      <div className="grid grid-cols-2 sm:grid-cols-3 xl:grid-cols-4 mx-[1rem] xl:mx-[10rem]  gap-5">
+      <div className="grid grid-cols-2 sm:grid-cols-3 xl:grid-cols-4 mx-[1rem] sm:mx-[2rem] xl:mx-[10rem] gap-5">
         <ElementGrid.Span1>
           <ServiceCard
             icon={Sparkles}
