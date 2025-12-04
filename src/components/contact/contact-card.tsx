@@ -5,5 +5,5 @@ interface ContactCardProps {
 }
 
 export function ContactCard({ children }: ContactCardProps) {
-  return <div>{children}</div>
+  return (<div className="col-span-1">{children}</div>)
 }
