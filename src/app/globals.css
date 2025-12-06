@@ -13,7 +13,7 @@
   --font-poppins: "Poppins", sans-serif;
   --font-lato: "Lato", sans-serif;
   --font-montserrat: "Montserrat", sans-serif;
-
+  --breakpoint-notebook: 974px;
 
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);

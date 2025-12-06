@@ -7,7 +7,7 @@ interface GridRootProps {
 export function GridRoot({ children }: GridRootProps) {
   return (
     <div
-      className="grid grid-cols-2 gap-5 md:gap-20 sm:gap-12 
+      className="grid grid-cols-2 gap-5 notebook:gap-10 md:gap-20 md:gap-12 notebook:gap-6
   mt-[2rem] sm:mt-[3rem]"
     >
       {children}

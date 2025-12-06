@@ -9,23 +9,24 @@ export default function About() {
   return (
     <div className="w-full mb-[2rem] xl:mb-[10rem]">
       <Header title="Sobre" />
+      <div className="h-50 w-50 notebook:bg-purple-600 xl:bg-emerald-600"/>
       <ElementGrid.Root>
         <ElementGrid.Span1>
           <div
             className="bg-[url('/images/smarthouse-about.jpg')] rounded-r-3xl 
             xl:rounded-3xl bg-cover bg-top 
-          w-full h-[18rem] xl:w-[45rem] sm:h-[35rem] ml-0 xl:ml-[8rem]"
+          w-full h-[18rem] notebook:w-[35rem] xl:w-[45rem] sm:h-[35rem] notebook:xl:h-[47rem] ml-0 xl:ml-[8rem]"
           />
         </ElementGrid.Span1>
         <ElementGrid.Span1>
-          <div className="flex flex-col mr-[1rem] xl:mr-[2rem] xl:mr-[10rem] gap-6 xl:gap-10 justify-center h-full">
-            <div className="text-xl sm:text-3xl xl:text-6xl font-poppins font-semibold">
+          <div className="flex flex-col mr-[1rem]  xl:mr-[2rem] xl:mr-[10rem] gap-6 xl:gap-10 justify-center h-full">
+            <div className="text-xl sm:text-3xl  xl:text-6xl font-poppins font-semibold ">
               <div className="text-[0.6rem] xl:text-2xl sm:text-base">
                 Sobre nós
               </div>
               Sempre faremos o nosso melhor!
             </div>
-            <div className=" hidden sm:block indent-10 font-poppins text-xl text-justify">
+            <div className=" hidden sm:block indent-10 font-poppins text-xl text-justify ">
               Na StayHomes, cada detalhe importa. Trabalhamos para criar
               experiências inteligentes, práticas e acolhedoras, oferecendo
               casas modernas que se adaptam ao jeito de viver de cada pessoa.

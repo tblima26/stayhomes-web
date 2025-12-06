@@ -8,7 +8,15 @@ export default function ContactUs() {
       <Header title="Contatos" />
       <div className="flex flex-col items-center justify-center gap-y-5 sm:gap-y-8 xl:gap-y-10">
         <Contact.Root>
-          Teste
+          <Contact.Card className="dark:bg-slate-600 ">
+            card1
+          </Contact.Card>
+          <Contact.Card className="dark:bg-slate-600">
+            card1
+          </Contact.Card>
+          <Contact.Card className=" bg-slate-900 text-white dark:bg-white dark:text-slate-900">
+            card1
+          </Contact.Card>
         </Contact.Root>
         <MapsElement />
       </div>
