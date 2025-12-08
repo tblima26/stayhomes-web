@@ -5,5 +5,5 @@ interface ContactDescriptionProps {
 }
 
 export function ContactDescription({ children }: ContactDescriptionProps) {
-  return <div>{children}</div>
+  return <div className="hidden xl:block text-base mx-[3rem] text-center font-poppins">{children}</div>
 }

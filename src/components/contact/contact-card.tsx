@@ -8,7 +8,12 @@ interface ContactCardProps {
 
 export function ContactCard({ children, className }: ContactCardProps) {
   return (
-    <div className={cn("col-span-1 flex flex-col items-center justify-center",className)}>
+    <div
+      className={cn(
+        "col-span-1 flex flex-col items-center justify-center md:hover:rounded-2xl gap-4 sm:gap-10 xl:gap-7 transition-all duration-700 md:hover:scale-110",
+        className
+      )}
+    >
       {children}
     </div>
   )
