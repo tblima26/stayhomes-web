@@ -39,7 +39,8 @@ export default function ContactUs() {
           </Contact.Card>
         </Contact.Root>
         <MapsElement />
-        <div className="grid grid-cols-2 xl:grid-cols-3  shadow-2xl xl:-translate-y-1/4 bg-background">
+        <div className="grid grid-cols-2 xl:grid-cols-3 shadow-2xl xl:-translate-y-1/4 
+        bg-background w-[22rem] md:w-[43rem] xl:w-[80rem]">
           <ContactForm />
           <div className="col-span-2 xl:col-span-1 bg-slate-900 font-poppins">
             <Information.Root>
