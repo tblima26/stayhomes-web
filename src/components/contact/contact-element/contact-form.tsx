@@ -53,8 +53,8 @@ const formSchema = z
   })
   .refine(
     (data) => {
-      if (!data.locInit || !data.locEnd) return true // skip se vazio
-      return data.locEnd > data.locInit // saída depois da entrada
+      if (!data.locInit || !data.locEnd) return true 
+      return data.locEnd > data.locInit 
     },
     {
       message: "A data de saída deve ser após a data de entrada",
@@ -68,7 +68,7 @@ export default function ContactForm() {
     register,
     handleSubmit,
     control,
-    formState: { errors },
+    formState: { errors, isSubmitting },
   } = useForm<FormSchema>({
     resolver: zodResolver(formSchema),
     defaultValues: {
@@ -254,7 +254,13 @@ export default function ContactForm() {
             )}
           />
         </FieldSet>
-        <Button type="submit">Enviar</Button>
+        <Button
+          variant="default"
+          type="submit"
+          disabled={isSubmitting}
+        >
+          {isSubmitting ? "Enviando..." : "Enviar"}
+        </Button>
         <Button variant="outline" type="reset">
           Limpar
         </Button>
