@@ -1,5 +1,6 @@
 "use client"
 
+import { AlertTriangle } from "lucide-react"
 import {
   NavigationMenu,
   NavigationMenuContent,
@@ -46,35 +47,17 @@ export default function MainMenu() {
                 >
                   <Link href="/">Home Page</Link>
                 </NavigationMenuLink>
-                <NavigationMenuLink asChild>
+                <NavigationMenuLink asChild className="bg-neutral-300/90 dark:bg-slate-700/90 flex items-center justify-center">
                   <Link href="/houses/1">Casa 1</Link>
                 </NavigationMenuLink>
-                <NavigationMenuLink asChild>
+                <NavigationMenuLink asChild className="bg-neutral-300/90 dark:bg-slate-700/90 flex items-center justify-center">
                   <Link href="/houses/2">Casa 2</Link>
                 </NavigationMenuLink>
-                <NavigationMenuLink asChild>
-                  <Link href="/houses/3">Casa 3</Link>
+                <NavigationMenuLink asChild className="bg-neutral-300/90 dark:bg-slate-700/90 flex flex-row gap-3 items-center justify-center">
+                  <Link href="/houses/3"><AlertTriangle className="text-red-400" /> <span>Em construção</span></Link>
                 </NavigationMenuLink>
-                <NavigationMenuLink asChild>
-                  <Link href="/houses/4">Casa 4</Link>
-                </NavigationMenuLink>
-                <NavigationMenuLink asChild>
-                  <Link href="/houses/5">Casa 5</Link>
-                </NavigationMenuLink>
-                <NavigationMenuLink asChild>
-                  <Link href="/houses/6">Casa 6</Link>
-                </NavigationMenuLink>
-                <NavigationMenuLink asChild>
-                  <Link href="/houses/7">Casa 7</Link>
-                </NavigationMenuLink>
-                <NavigationMenuLink asChild>
-                  <Link href="/houses/8">Casa 8</Link>
-                </NavigationMenuLink>
-                <NavigationMenuLink asChild>
-                  <Link href="/houses/9">Casa 9</Link>
-                </NavigationMenuLink>
-                <NavigationMenuLink asChild>
-                  <Link href="/houses/10">Casa 10</Link>
+                <NavigationMenuLink asChild className="bg-neutral-300/90 dark:bg-slate-700/90 flex flex-row gap-3 items-center justify-center">
+                  <Link href="/houses/4"><AlertTriangle className="text-red-400"/> <span>Em construção</span></Link>
                 </NavigationMenuLink>
               </div>
             </NavigationMenuContent>

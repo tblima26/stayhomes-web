@@ -24,14 +24,25 @@ export default function Banner() {
   }, [])
 
   return (
-    <video
-      key={video}
-      src={video}
-      autoPlay
-      loop
-      muted
-      playsInline
-      className="top-0 h-screen w-full object-cover z-0"
+    <div className="w-full h-full relative">
+  <video
+    key={video}
+    src={video}
+    autoPlay
+    loop
+    muted
+    playsInline
+    className="top-0 h-screen w-full object-cover z-0"
+  />
+
+  <div className="absolute inset-0 flex items-center justify-center z-10 ">
+    <img
+      src="/logo/stayhomes.png"
+      alt="logo"
+      className="w-[20rem] h-auto bg-white/10 backdrop-blur-md p-5 border rounded-2xl "
     />
+  </div>
+</div>
+
   )
 }

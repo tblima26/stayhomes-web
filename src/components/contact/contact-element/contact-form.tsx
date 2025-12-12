@@ -22,6 +22,7 @@ import { Textarea } from "../../ui/textarea"
 import { z } from "zod"
 import { useForm, Controller } from "react-hook-form"
 import { DatePicker } from "./input-picker"
+import { createLinkToWhatsapp } from "@/components/utils/utils"
 
 const formSchema = z
   .object({
@@ -85,8 +86,8 @@ export default function ContactForm() {
   })
 
   function handleContactUs(data: FormSchema) {
-    console.log("Entrou!")
-    console.log(data)
+    const m = createLinkToWhatsapp(data)
+    window.open(m, "_blank")
   }
 
   return (

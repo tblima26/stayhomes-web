@@ -7,7 +7,6 @@ export default function FooterLinks() {
         <Link href="/about">Sobre</Link>
         <Link href="/mission">Missão</Link>
         <Link href="/services">Serviços</Link>
-        <Link href="/houses">Hospedagens</Link>
         <Link href="/contactus">Contato</Link>
       </div>
     </div>

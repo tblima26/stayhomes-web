@@ -22,7 +22,7 @@ import {
 
 export default function Services() {
   return (
-    <div className="w-full">      
+    <div className="w-full">
       <div className="mx-[1rem] sm:mx-[5rem] xl:mx-[20rem]  flex flex-col my-6 items-center justify-center">
         <div className="font-cinzel text-3xl xl:text-5xl p-5">
           Nossos Serviços
@@ -102,7 +102,8 @@ export default function Services() {
       </div>
       <ServiceContact />
       <div className="w-full flex items-center justify-center my-8">
-        <div className=" w-[20rem] sm:w-[40rem] xl:w-[50rem] flex flex-col p-6 border-2 justify-center rounded-2xl shadow-2xl font-poppins">
+        <div className=" w-[20rem] sm:w-[40rem] xl:w-[50rem] flex flex-col p-6 
+        border-2 justify-center rounded-2xl shadow-2xl font-poppins dark:bg-slate-800">
           <div className="flex gap-3 text-xl font-lato ">
             <p className="font-bold ">
               <Sparkles className="fill-current" />
@@ -115,7 +116,7 @@ export default function Services() {
               <AccordionTrigger className="py-3">
                 Preciso assinar contrato para alugar uma casa da StayHomes?
               </AccordionTrigger>
-              <AccordionContent className="text-justify" >
+              <AccordionContent className="text-justify">
                 <p>
                   Sim. Trabalhamos com contrato formal para garantir total
                   transparência e segurança para a empresa contratante e para o
@@ -131,9 +132,9 @@ export default function Services() {
               <AccordionContent className="text-justify">
                 <p>
                   Todos os principais custos estão inclusos: energia, internet,
-                  manutenção, limpeza e uso do carro elétrico.
+                  manutenção, limpeza e uso do carro elétrico. Não há contas
+                  extras mensais comuns para o morador.
                 </p>
-                <p>Não há contas extras mensais comuns para o morador.</p>
               </AccordionContent>
             </AccordionItem>
 
@@ -158,9 +159,8 @@ export default function Services() {
                 <p>
                   Sim! Temos um atendimento diário para pedidos: você pode
                   solicitar compras, refeições ou outros serviços via app, voz
-                  ou telefone.
+                  ou telefone. Cuidamos de tudo para você.
                 </p>
-                <p>Cuidamos de tudo para você.</p>
               </AccordionContent>
             </AccordionItem>
 
@@ -185,11 +185,8 @@ export default function Services() {
                 <p>
                   Sim. Todas as casas da StayHomes têm automação completa:
                   controle de luz, ar condicionado, cortinas, áudio, televisão e
-                  muito mais.
-                </p>
-                <p>
-                  Tudo pode ser controlado por voz ou celular para garantir
-                  conforto total.
+                  muito mais. Tudo pode ser controlado por voz ou celular para
+                  garantir conforto total.
                 </p>
               </AccordionContent>
             </AccordionItem>

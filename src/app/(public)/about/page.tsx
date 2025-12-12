@@ -9,7 +9,6 @@ export default function About() {
   return (
     <div className="w-full mb-[2rem] xl:mb-[10rem]">
       <Header title="Sobre" />
-      <div className="h-50 w-50 notebook:bg-purple-600 xl:bg-emerald-600"/>
       <ElementGrid.Root>
         <ElementGrid.Span1>
           <div

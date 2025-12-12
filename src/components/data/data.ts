@@ -9,7 +9,6 @@ export const data = {
       kitchen: 1,
       pool: true,
       available: true,
-      media: "images/nohouse.jpg",
     },
     {
       id: 2,
@@ -19,8 +18,7 @@ export const data = {
       livingroom: 1,
       kitchen: 1,
       pool: true,
-      available:true,
-      media: "images/nohouse.jpg",
+      available: true,
     },
     {
       id: 3,
@@ -31,7 +29,6 @@ export const data = {
       kitchen: 0,
       pool: false,
       available: false,
-      media: "images/nohouse.jpg",
     },
     {
       id: 4,
@@ -42,7 +39,6 @@ export const data = {
       kitchen: 0,
       pool: false,
       available: false,
-      media: "images/nohouse.jpg",
     },
     {
       id: 5,
@@ -53,7 +49,6 @@ export const data = {
       kitchen: 0,
       pool: true,
       available: false,
-      media: "images/nohouse.jpg",
     },
     {
       id: 6,
@@ -64,7 +59,6 @@ export const data = {
       kitchen: 0,
       pool: true,
       available: false,
-      media: "images/nohouse.jpg",
     },
     {
       id: 7,
@@ -75,7 +69,6 @@ export const data = {
       kitchen: 0,
       pool: false,
       available: false,
-      media: "images/nohouse.jpg",
     },
     {
       id: 8,
@@ -86,7 +79,6 @@ export const data = {
       kitchen: 0,
       pool: true,
       available: false,
-      media: "images/nohouse.jpg",
     },
     {
       id: 9,
@@ -97,7 +89,6 @@ export const data = {
       kitchen: 0,
       pool: true,
       available: false,
-      media: "images/nohouse.jpg",
     },
     {
       id: 10,
@@ -108,7 +99,6 @@ export const data = {
       kitchen: 0,
       pool: true,
       available: false,
-      media: "images/nohouse.jpg",
     },
   ],
 }
