@@ -11,7 +11,7 @@ export function InfoLink({ children, icon: Icon, link }: InfoLinkProps) {
   return (
  
     <Link href={link} >
-      <div className="flex gap-5 items-center  xl:text-xl">
+      <div className="flex gap-5 items-center xl:text-xl">
         <Icon /> {children}
       </div>
     </Link>

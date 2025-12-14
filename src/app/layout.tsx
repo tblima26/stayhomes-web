@@ -19,8 +19,8 @@ export default function RootLayout({
     <html lang="en">
       <body>
         <div
-          className="w-full flex justify-between p-4 sm:justify-around 
-        sm:p-1 fixed z-10 backdrop-blur-sm bg-background/20"
+          className="min-w-screen flex justify-between p-4 xl:justify-around 
+        fixed z-10 backdrop-blur-sm bg-background/20"
         >
           <LogoDrower />
           <MainMenu />

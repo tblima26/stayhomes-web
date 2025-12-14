@@ -22,74 +22,78 @@ export default async function CasaPage({ params }: CasaProps) {
     return (
       <ElementGrid.Root>
         <ElementGrid.Span1>
-          <div className="ml-[10rem]">
+          <div className="xl:ml-[10rem]">
             <video
               src={`/houses/${id}/house.mp4`}
               autoPlay
               loop
               muted
               playsInline
-              className="h-full w-full object-cover rounded-2xl overflow-hidden"
+              className="h-[11.5rem] xl:h-full w-full object-cover rounded-r-2xl xl:rounded-2xl overflow-hidden"
             />
+            <div className="xl:hidden block h-[10rem] ml- xl:ml-[10rem]">
+            <HouseCarousel media={photos} />
+          </div>
           </div>
         </ElementGrid.Span1>
         <ElementGrid.Span1>
-          <div className=" flex flex-col h-full justify-between mr-[10rem]">
+          <div className=" flex flex-col h-full justify-between mr-[1rem] xl:mr-[10rem] ">
             <div className="flex gap-10 items-center">
               <h1 className="text-[0.7rem] text-neutral-500 font-semibold font-lato">
                 Casa {id}
               </h1>
               <HouseBadge available />
             </div>
-            <span className="text-2xl font-semibold font-lato">
+            <span className="my-4 xl:my-0 text-xs xl:text-2xl font-semibold font-lato">
               Residencial Alpha Ville
             </span>
             <HouseCategory score={4.8} reviews={15} />
-            <div className="text-xs text-neutral-600 dark:text-neutral-300 font-poppins">
+            <div className="text-[0.6rem] xl:text-xs text-neutral-600 dark:text-neutral-300 font-poppins">
               “StayHomes: onde cada casa combina conforto, estilo e bem-estar,
               oferecendo experiências únicas em todos os detalhes.”
             </div>
-            <Separator orientation="horizontal" />
-            <div className="grid grid-cols-2 gap-4">
-              <div className="col-span-2 font-semibold font-lato">
+            <Separator orientation="horizontal" className="mt-2 md:mt-0" />
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-3 xl:gap-4">
+              <div className="col-span-1 md:col-span-2 font-semibold font-lato text-xs xl:text-xl py-2 xl:py-0">
                 Especificação
               </div>
-              <div className="col-span-1 space-y-1">
-                <p className="flex gap-3 items-center">
-                  <Toilet size={20} />
+              <div className="col-span-1 space-y-2">
+                <p className="flex gap-3 items-center text-[0.7rem] xl:text-base">
+                  <Toilet className="w-auto h-3 xl:h-5" />
                   Banheiros: {house?.bathrooms}
                 </p>
-                <p className="flex gap-3 items-center">
-                  <Bed size={20} />
+                <p className="flex gap-3 items-center text-[0.7rem] xl:text-base">
+                  <Bed className="w-auto h-3 xl:h-5" />
                   Quartos: {house?.bedrooms}
                 </p>
-                <p className="flex gap-3 items-center">
-                  <Coffee size={20} />
+                <p className="flex gap-3 items-center text-[0.7rem] xl:text-base">
+                  <Coffee className="w-auto h-3 xl:h-5" />
                   Cozinha: {house?.kitchen}
                 </p>
               </div>
-              <div className="col-span-1 space-y-1">
-                <p className="flex gap-3 items-center">
-                  <Sofa size={20} />
+              <div className="col-span-1 space-y-2">
+                <p className="flex gap-3 items-center text-[0.7rem] xl:text-base">
+                  <Sofa className="w-auto h-3 xl:h-5" />
                   Sala de estar: {house?.livingroom}
                 </p>
-                <p className="flex gap-3 items-center">
-                  <Home size={20} />
+                <p className="flex gap-3 items-center text-[0.7rem] xl:text-base">
+                  <Home className="w-auto h-3 xl:h-5" />
                   Suites: {house?.suites}
                 </p>
-                <p className="flex gap-3 items-center">
-                  <Droplet size={20} />
+                <p className="flex gap-3 items-center text-[0.7rem] xl:text-base">
+                  <Droplet className="w-auto h-3 xl:h-5" />
                   Piscina: {house?.pool ? "Sim" : "Não"}
                 </p>
               </div>
             </div>
           </div>
         </ElementGrid.Span1>
-        <ElementGrid.Span1>
-          <div className="ml-[10rem]">
+        <ElementGrid.Span2>
+          <div className="hidden xl:block h-auto xl:mx-[10rem]">
             <HouseCarousel media={photos} />
           </div>
-        </ElementGrid.Span1>
+        </ElementGrid.Span2>
+        
       </ElementGrid.Root>
     )
   } else {
@@ -99,12 +103,14 @@ export default async function CasaPage({ params }: CasaProps) {
           className="bg-[url('/images/construction.jpg')] w-full h-full bg-cover 
         flex flex-col gap-5 items-center justify-center"
         >
-         
-            <img src="/logo/stayhomes.png" alt="logo" className="h-[10rem] bg-cover" />
-            <span className="text-3xl font-bold font-montserrat py-2 px-6 text-emerald-700 bg-accent/80 rounded-3xl">
-              Estamos em construção de novas casas...
-            </span>
-     
+          <img
+            src="/logo/stayhomes.png"
+            alt="logo"
+            className="h-[10rem] bg-cover"
+          />
+          <span className="text-xl xl:text-3xl font-bold font-montserrat py-2 px-6 text-emerald-700 bg-accent/80 rounded-3xl">
+            Estamos em obras para em breve atendê-los!
+          </span>
         </div>
       </div>
     )

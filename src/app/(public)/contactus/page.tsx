@@ -5,7 +5,16 @@ import MapsElement from "@/components/contact/google-maps-element"
 import { Information } from "@/components/contact/information"
 import { Separator } from "@/components/ui/separator"
 
-import { Globe, Instagram, Mail, MapPin, MessageCircle, Phone } from "lucide-react"
+import {
+  Facebook,
+  Globe,
+  Instagram,
+  Mail,
+  MapPin,
+  MessageCircle,
+  Phone,
+  Twitter,
+} from "lucide-react"
 
 export default function ContactUs() {
   return (
@@ -39,12 +48,16 @@ export default function ContactUs() {
           </Contact.Card>
         </Contact.Root>
         <MapsElement />
-        <div className="grid grid-cols-2 xl:grid-cols-3 shadow-2xl xl:-translate-y-1/4 
-        bg-background w-[22rem] md:w-[43rem] xl:w-[80rem]">
+        <div
+          className="grid grid-cols-2 xl:grid-cols-3 shadow-2xl xl:-translate-y-1/4 
+        bg-background w-[22rem] md:w-[43rem] xl:w-[75rem]"
+        >
           <ContactForm />
           <div className="col-span-2 xl:col-span-1 bg-slate-900 font-poppins">
             <Information.Root>
-              <Information.Title>Inoformações de Contato</Information.Title>
+              <Information.Title>Contato</Information.Title>
+
+              <Separator orientation="horizontal" className="hidden xl:block" />
               <Information.Link link="https://wa.me/5561981797054" icon={Phone}>
                 (61) 98179 7054
               </Information.Link>
@@ -64,15 +77,11 @@ export default function ContactUs() {
                   link="https://www.instagram.com/fisiokarolsalmona/"
                 />
                 <Information.Social
-                  icon={Instagram}
+                  icon={Twitter}
                   link="https://www.instagram.com/fisiokarolsalmona/"
                 />
                 <Information.Social
-                  icon={Instagram}
-                  link="https://www.instagram.com/fisiokarolsalmona/"
-                />
-                <Information.Social
-                  icon={Instagram}
+                  icon={Facebook}
                   link="https://www.instagram.com/fisiokarolsalmona/"
                 />
               </Information.SocialGroup>

@@ -7,7 +7,7 @@ export default function HousesLayout({
 }>) {
   return (
     <div className="w-full mb-[2rem] sm:mb-[10rem]">
-      <Header title="Houses" />
+      <Header title="Hospedagens" />
       {children}
     </div>
   )

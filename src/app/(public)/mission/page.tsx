@@ -9,7 +9,7 @@ export default function Mission() {
       <ElementGrid.Root>
         <ElementGrid.Span1>
           <div className="flex flex-col ml-[1rem] xl:ml-[10rem] gap-y-6 xl:gap-20 p-1 xl:p-6 font-poppins">
-            <div className="font-semibold text-xl xl:text-4xl  text-slate-700">
+            <div className="font-semibold text-xl xl:text-4xl ">
               Nossa Missão
             </div>
             <div className="hidden sm:block text-3xl md:text-xl indent-10 text-justify">
@@ -74,7 +74,7 @@ export default function Mission() {
       </ElementGrid.Root>
 
       <div className="flex flex-col items-center justify-center ml-4 gap-10 mt-10 xl:mt-20">
-        <div className="text-4xl xl:text-6xl text-slate-500 font-lato  font-bold">
+        <div className="text-4xl xl:text-6xl font-lato  font-bold">
           Nossa Equipe
         </div>
         <div className="text-[0.7rem] xl:text-2xl font-poppins text-justify indent-5 mx-10 xl:mx-20">

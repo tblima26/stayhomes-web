@@ -18,10 +18,10 @@ interface HouseCarouselProps {
 
 export default function HouseCarousel({ media }: HouseCarouselProps) {
   return (
-    <Carousel>
+    <Carousel className=" mt-7 xl:mt-0">
       <CarouselContent>
         {media.map((item, index) => (
-          <CarouselItem key={index} className="basis-1/3">
+          <CarouselItem key={index} className=" h-[10rem] xl:h-[20rem] basis-1/2 xl:basis-1/4">
             {item.type === "video" ? (
               <video
                 src={item.src}
