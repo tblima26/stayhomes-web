@@ -4,8 +4,19 @@ import { ElementGrid } from "@/components/element-grid"
 import HouseBadge from "@/components/house-element/house-bedge"
 import HouseCarousel from "@/components/house-element/house-carousel"
 import HouseCategory from "@/components/house-element/house-category"
+import { Button } from "@/components/ui/button"
 import { Separator } from "@/components/ui/separator"
-import { Bed, Coffee, Droplet, Home, Sofa, Star, Toilet } from "lucide-react"
+import {
+  Bed,
+  Coffee,
+  Droplet,
+  Home,
+  PhoneCall,
+  Sofa,
+  Star,
+  Toilet,
+} from "lucide-react"
+import Link from "next/link"
 
 interface CasaProps {
   params: {
@@ -32,8 +43,8 @@ export default async function CasaPage({ params }: CasaProps) {
               className="h-[11.5rem] xl:h-full w-full object-cover rounded-r-2xl xl:rounded-2xl overflow-hidden"
             />
             <div className="xl:hidden block h-[10rem] ml- xl:ml-[10rem]">
-            <HouseCarousel media={photos} />
-          </div>
+              <HouseCarousel media={photos} />
+            </div>
           </div>
         </ElementGrid.Span1>
         <ElementGrid.Span1>
@@ -48,12 +59,12 @@ export default async function CasaPage({ params }: CasaProps) {
               Residencial Alpha Ville
             </span>
             <HouseCategory score={4.8} reviews={15} />
-            <div className="text-[0.6rem] xl:text-xs text-neutral-600 dark:text-neutral-300 font-poppins">
+            <div className="text-[0.6rem] xl:text-base text-neutral-600 dark:text-neutral-300 font-poppins">
               “StayHomes: onde cada casa combina conforto, estilo e bem-estar,
               oferecendo experiências únicas em todos os detalhes.”
             </div>
             <Separator orientation="horizontal" className="mt-2 md:mt-0" />
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-3 xl:gap-4">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-3 xl:gap-4 font-poppins">
               <div className="col-span-1 md:col-span-2 font-semibold font-lato text-xs xl:text-xl py-2 xl:py-0">
                 Especificação
               </div>
@@ -86,6 +97,14 @@ export default async function CasaPage({ params }: CasaProps) {
                 </p>
               </div>
             </div>
+            <div>
+              <Button asChild>
+                <div className="gap-x-4">
+                  <PhoneCall className="animate-bounce" />
+                  <Link href="/contactus">Entre em contato agora!</Link>
+                </div>
+              </Button>
+            </div>
           </div>
         </ElementGrid.Span1>
         <ElementGrid.Span2>
@@ -93,7 +112,6 @@ export default async function CasaPage({ params }: CasaProps) {
             <HouseCarousel media={photos} />
           </div>
         </ElementGrid.Span2>
-        
       </ElementGrid.Root>
     )
   } else {

@@ -45,7 +45,7 @@ export default function MainMenu() {
                   className="row-span-4 bg-linear-to-t from-muted/20 to-muted 
                   flex items-center justify-center"
                 >
-                  <Link href="/">Home Page</Link>
+                  <Link href="/"><img src="/logo/stayhomes.png" alt="logo" /></Link>
                 </NavigationMenuLink>
                 <NavigationMenuLink asChild className="bg-neutral-300/90 dark:bg-slate-700/90 flex items-center justify-center">
                   <Link href="/houses/1">Casa 1</Link>
