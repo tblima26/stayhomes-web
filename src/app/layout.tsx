@@ -16,11 +16,19 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en">
-      <body>
+    <html lang="pt-BR" suppressHydrationWarning>
+      <head>
+        {/* Restaura o tema salvo antes da pintura, evitando o "flash" de tema claro */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `try{if(localStorage.getItem("theme")==="dark")document.documentElement.classList.add("dark")}catch(e){}`,
+          }}
+        />
+      </head>
+      <body className="overflow-x-hidden">
         <div
-          className="min-w-screen flex justify-between p-4 xl:justify-around 
-        fixed z-10 backdrop-blur-sm bg-background/20"
+          className="fixed inset-x-0 top-0 z-10 flex justify-between p-4 xl:justify-around
+        3xl:px-[10%] backdrop-blur-sm bg-background/20"
         >
           <LogoDrower />
           <MainMenu />

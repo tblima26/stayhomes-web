@@ -13,22 +13,28 @@ import {
   Home,
   PhoneCall,
   Sofa,
-  Star,
   Toilet,
 } from "lucide-react"
 import Link from "next/link"
 
 interface CasaProps {
-  params: {
+  params: Promise<{
     id: string
-  }
+  }>
 }
+export async function generateStaticParams() {
+  return data.houses.map((house) => ({
+    id: String(house.id),
+  }))
+}
+
+export const dynamicParams = false
 
 export default async function CasaPage({ params }: CasaProps) {
   const { id } = await params
-  if (Number(id) < 3) {
-    const house = data.houses.find((h) => h.id === Number(id))
-    const photos = getHouseMedia(id)
+  const house = data.houses.find((h) => h.id === Number(id))
+  if (house?.available) {
+    const photos = getHouseMedia(id).filter((item) => item.type === "photo")
 
     return (
       <ElementGrid.Root>
@@ -53,7 +59,7 @@ export default async function CasaPage({ params }: CasaProps) {
               <h1 className="text-[0.7rem] text-neutral-500 font-semibold font-lato">
                 Casa {id}
               </h1>
-              <HouseBadge available />
+              <HouseBadge available={house.available} />
             </div>
             <span className="my-4 xl:my-0 text-xs xl:text-2xl font-semibold font-lato">
               Residencial Alpha Ville
@@ -71,29 +77,29 @@ export default async function CasaPage({ params }: CasaProps) {
               <div className="col-span-1 space-y-2">
                 <p className="flex gap-3 items-center text-[0.7rem] xl:text-base">
                   <Toilet className="w-auto h-3 xl:h-5" />
-                  Banheiros: {house?.bathrooms}
+                  Banheiros: {house.bathrooms}
                 </p>
                 <p className="flex gap-3 items-center text-[0.7rem] xl:text-base">
                   <Bed className="w-auto h-3 xl:h-5" />
-                  Quartos: {house?.bedrooms}
+                  Quartos: {house.bedrooms}
                 </p>
                 <p className="flex gap-3 items-center text-[0.7rem] xl:text-base">
                   <Coffee className="w-auto h-3 xl:h-5" />
-                  Cozinha: {house?.kitchen}
+                  Cozinha: {house.kitchen}
                 </p>
               </div>
               <div className="col-span-1 space-y-2">
                 <p className="flex gap-3 items-center text-[0.7rem] xl:text-base">
                   <Sofa className="w-auto h-3 xl:h-5" />
-                  Sala de estar: {house?.livingroom}
+                  Sala de estar: {house.livingroom}
                 </p>
                 <p className="flex gap-3 items-center text-[0.7rem] xl:text-base">
                   <Home className="w-auto h-3 xl:h-5" />
-                  Suites: {house?.suites}
+                  Suites: {house.suites}
                 </p>
                 <p className="flex gap-3 items-center text-[0.7rem] xl:text-base">
                   <Droplet className="w-auto h-3 xl:h-5" />
-                  Piscina: {house?.pool ? "Sim" : "Não"}
+                  Piscina: {house.pool ? "Sim" : "Não"}
                 </p>
               </div>
             </div>

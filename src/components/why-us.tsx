@@ -1,6 +1,6 @@
 export default function WhyUsHomePage() {
   return (
-    <div className="w-[20rem] w-full  justify-center">
+    <div className="w-full justify-center 3xl:max-w-[110rem] 3xl:mx-auto">
       <div className="flex items-center justify-center">
         <span className="sm:text-5xl text-xl mb-[3rem] sm:mb-[6rem] font-poppins text-slate-700 dark:text-white">
           POR QUE NÓS?
@@ -8,7 +8,7 @@ export default function WhyUsHomePage() {
       </div>
       <div className="grid grid-cols-2 gap-5 sm:gap-10 ">
         <div className="col-span-1 h-[10rem] sm:h-[30rem] bg-[url('/images/smarthome.jpg')] 
-        bg-cover bg-center rounded-r-4xl my-auto shadow-2xl" />
+        bg-cover bg-center rounded-r-4xl 3xl:rounded-4xl my-auto shadow-2xl" />
         <div className="block sm:hidden text-xs">
           <ul className="text-justify space-y-3">
             <li>Economia de recursos.</li>
@@ -76,7 +76,7 @@ export default function WhyUsHomePage() {
           </p>
         </div>
         <div className="col-span-1 h-[10rem] sm:h-[30rem] bg-[url('/images/smartphone.jpg')] 
-        bg-cover bg-center rounded-l-4xl my-auto shadow-2xl" />
+        bg-cover bg-center rounded-l-4xl 3xl:rounded-4xl my-auto shadow-2xl" />
       </div>
     </div>
   )

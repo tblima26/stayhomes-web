@@ -12,13 +12,14 @@ export default function About() {
       <ElementGrid.Root>
         <ElementGrid.Span1>
           <div
-            className="bg-[url('/images/smarthouse-about.jpg')] rounded-r-3xl 
-            xl:rounded-3xl bg-cover bg-top 
-          w-full h-[18rem] notebook:w-[35rem] xl:w-[45rem] sm:h-[35rem] notebook:xl:h-[47rem] ml-0 xl:ml-[8rem]"
+            className="bg-[url('/images/smarthouse-about.jpg')] rounded-r-3xl
+            xl:rounded-3xl bg-cover bg-top
+          w-full h-[18rem] sm:h-[35rem] xl:h-[42rem] 3xl:h-[47rem]
+          xl:w-auto xl:max-w-[45rem] xl:ml-[8%] 3xl:ml-auto"
           />
         </ElementGrid.Span1>
         <ElementGrid.Span1>
-          <div className="flex flex-col mr-[1rem]  xl:mr-[2rem] xl:mr-[10rem] gap-6 xl:gap-10 justify-center h-full">
+          <div className="flex flex-col mr-[1rem] xl:mr-[10%] 3xl:mr-[10rem] gap-6 xl:gap-10 justify-center h-full">
             <div className="text-xl sm:text-3xl  xl:text-6xl font-poppins font-semibold ">
               <div className="text-[0.6rem] xl:text-2xl sm:text-base">
                 Sobre nós
@@ -52,7 +53,7 @@ export default function About() {
           </div>
         </ElementGrid.Span1>
         <ElementGrid.Span1>
-          <div className="flex flex-col ml-[1rem] sm:ml-[3rem] xl:ml-[10rem] gap-5">
+          <div className="flex flex-col ml-[1rem] sm:ml-[3rem] xl:ml-[10%] 3xl:ml-[10rem] gap-5">
             <div className="text-2xl xl:text-4xl font-poppins font-semibold">
               Nossas habilidades
             </div>
@@ -78,7 +79,7 @@ export default function About() {
               <MetricCounter text="Avaliações Positivas" value={96} />
             </ElementGrid.Span1>
             <ElementGrid.Span1>
-              <div className="mr-[1rem] xl:mr-[20rem]">
+              <div className="mr-[1rem] xl:mr-[15%]">
                 <MetricCounter
                   text="Obras em Andamento"
                   value={9}
@@ -90,7 +91,7 @@ export default function About() {
               <MetricCounter text="Cidades" value={14} />
             </ElementGrid.Span1>
             <ElementGrid.Span1>
-              <div className="mr-[1rem] xl:mr-[20rem]">
+              <div className="mr-[1rem] xl:mr-[15%]">
                 <MetricCounter text="Parceiros" value={76} />
               </div>
             </ElementGrid.Span1>

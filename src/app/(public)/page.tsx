@@ -20,9 +20,9 @@ export default function App() {
         <span className="text-3xl font-poppins text-slate-700 dark:text-white">Explore nossas Casas</span>
         <div className=" mt-10">
           <Carousel>
-            <CarouselContent className="h-[20rem] w-full sm:w-[60rem]">
-              <CarouselItem className="basis-full sm:basis-1/3">
-                <div className="rounded-2xl">
+            <CarouselContent className="h-[20rem] w-full sm:w-[60rem] 3xl:w-[90rem] 3xl:h-[24rem]">
+              <CarouselItem className="basis-full sm:basis-1/3 3xl:basis-1/4">
+                <div className="h-full overflow-hidden rounded-2xl">
                   <img
                     src="/images/nohouse.jpg"
                     alt="nohouse"
@@ -30,8 +30,8 @@ export default function App() {
                   />
                 </div>
               </CarouselItem>
-              <CarouselItem className="basis-full sm:basis-1/3">
-                <div className="rounded-2xl">
+              <CarouselItem className="basis-full sm:basis-1/3 3xl:basis-1/4">
+                <div className="h-full overflow-hidden rounded-2xl">
                   <img
                     src="/images/nohouse.jpg"
                     alt="nohouse"
@@ -39,8 +39,8 @@ export default function App() {
                   />
                 </div>
               </CarouselItem>
-              <CarouselItem className="basis-full sm:basis-1/3">
-                <div className="rounded-2xl">
+              <CarouselItem className="basis-full sm:basis-1/3 3xl:basis-1/4">
+                <div className="h-full overflow-hidden rounded-2xl">
                   <img
                     src="/images/nohouse.jpg"
                     alt="nohouse"
@@ -48,8 +48,8 @@ export default function App() {
                   />
                 </div>
               </CarouselItem>
-              <CarouselItem className="basis-full sm:basis-1/3">
-                <div className="rounded-2xl">
+              <CarouselItem className="basis-full sm:basis-1/3 3xl:basis-1/4">
+                <div className="h-full overflow-hidden rounded-2xl">
                   <img
                     src="/images/nohouse.jpg"
                     alt="nohouse"

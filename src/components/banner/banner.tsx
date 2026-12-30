@@ -24,7 +24,7 @@ export default function Banner() {
   }, [])
 
   return (
-    <div className="w-screen h-full relative">
+    <div className="w-full h-full relative">
       <video
         key={video}
         src={video}
@@ -32,14 +32,14 @@ export default function Banner() {
         loop
         muted
         playsInline
-        className="top-0 h-screen w-full object-cover z-0"
+        className="top-0 h-screen w-full object-cover z-0 block"
       />
 
       <div className="absolute inset-0 flex items-center justify-center z-0 ">
         <img
           src="/logo/stayhomes.png"
           alt="logo"
-          className="w-[10rem] xl:w-[20rem] h-auto bg-white/10 backdrop-blur-md p-5 border rounded-2xl"
+          className="w-[10rem] xl:w-[20rem] 3xl:w-[24rem] h-auto bg-white/10 backdrop-blur-md p-5 border rounded-2xl"
         />
       </div>
     </div>

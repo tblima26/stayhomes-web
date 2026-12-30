@@ -9,6 +9,7 @@ export const data = {
       kitchen: 1,
       pool: true,
       available: true,
+      media: "/houses/1/sala-jantar.jpg",
     },
     {
       id: 2,
@@ -19,6 +20,7 @@ export const data = {
       kitchen: 1,
       pool: true,
       available: true,
+      media: "/houses/2/sala-jantar.jpg",
     },
     {
       id: 3,
@@ -29,6 +31,7 @@ export const data = {
       kitchen: 0,
       pool: false,
       available: false,
+      media: "/images/nohouse.jpg",
     },
     {
       id: 4,
@@ -39,6 +42,7 @@ export const data = {
       kitchen: 0,
       pool: false,
       available: false,
+      media: "/images/nohouse.jpg",
     },
   ],
 }

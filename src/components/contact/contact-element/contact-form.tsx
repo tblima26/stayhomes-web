@@ -62,15 +62,17 @@ const formSchema = z
       path: ["locEnd"],
     }
   )
-export type FormSchema = z.infer<typeof formSchema>
+export type FormSchema = z.output<typeof formSchema>
+type FormInput = z.input<typeof formSchema>
 
 export default function ContactForm() {
   const {
     register,
     handleSubmit,
     control,
+    reset,
     formState: { errors, isSubmitting },
-  } = useForm<FormSchema>({
+  } = useForm<FormInput, unknown, FormSchema>({
     resolver: zodResolver(formSchema),
     defaultValues: {
       name: "",
@@ -182,6 +184,7 @@ export default function ContactForm() {
                       <Label>Pessoas</Label>
                       <Input
                         {...field}
+                        value={field.value as number | string}
                         type="number"
                         placeholder="Número de pessoas"
                         min={1}
@@ -262,7 +265,7 @@ export default function ContactForm() {
         >
           {isSubmitting ? "Enviando..." : "Enviar"}
         </Button>
-        <Button variant="outline" type="reset">
+        <Button variant="outline" type="button" onClick={() => reset()}>
           Limpar
         </Button>
       </form>

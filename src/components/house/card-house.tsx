@@ -1,9 +1,6 @@
-import Link from "next/link"
-
 interface CardHouseProps {
   available: boolean
   pathImg: string
-  
 }
 
 export default function CardHouse({ pathImg, available }: CardHouseProps) {
@@ -12,8 +9,9 @@ export default function CardHouse({ pathImg, available }: CardHouseProps) {
     className="flex flex-col overflow-hidden gap-2 border-2 rounded-xl bg-neutral-300 shadow-2xl dark:bg-slate-900">
       <img
         src={pathImg}
-        alt=""
-        className={`object-cover 
+        alt={available ? "Foto da casa" : "Casa em construção"}
+        loading="lazy"
+        className={`w-full aspect-[4/3] object-cover
       ${available ? "" : "grayscale-100 cursor-not-allowed"}`}
       />
 

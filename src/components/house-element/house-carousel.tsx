@@ -13,7 +13,6 @@ interface HouseMediaItem {
 
 interface HouseCarouselProps {
   media: HouseMediaItem[]
-  onSelect: (item: HouseMediaItem) => void
 }
 
 export default function HouseCarousel({ media }: HouseCarouselProps) {

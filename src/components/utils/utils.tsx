@@ -1,6 +1,6 @@
 import type { FormSchema } from "../contact/contact-element/contact-form"
 
-export function formatDate(date: Date) {
+export function formatDate(date: Date | undefined) {
   if (!date) {
     return ""
   }
@@ -48,6 +48,7 @@ ${message}
 
 Fico no aguardo do retorno. Obrigado!`
   )
-  const link = `https://api.whatsapp.com/send?phone=6294720252&text=${url}`
+  // Formato internacional obrigatório: 55 (Brasil) + DDD + número
+  const link = `https://api.whatsapp.com/send?phone=556294720252&text=${url}`
   return link
 }

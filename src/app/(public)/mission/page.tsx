@@ -4,7 +4,7 @@ import { ElementGrid } from "@/components/element-grid"
 
 export default function Mission() {
   return (
-    <div className="w-full mb-[2rem] mb-[10rem]">
+    <div className="w-full mb-[2rem] sm:mb-[10rem]">
       <Header title="Missão" />
       <ElementGrid.Root>
         <ElementGrid.Span1>
@@ -42,7 +42,7 @@ export default function Mission() {
               loop
               muted
               playsInline
-              className="object-cover object-contain rounded-r-3xl h-full object-center"
+              className="object-cover rounded-r-3xl 3xl:rounded-3xl h-full object-center"
             />
           </div>
         </ElementGrid.Span1>
