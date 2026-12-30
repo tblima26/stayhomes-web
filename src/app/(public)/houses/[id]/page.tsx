@@ -1,7 +1,7 @@
 import { data } from "@/components/data/data"
 import { getHouseMedia } from "@/components/data/utils-data"
 import { ElementGrid } from "@/components/element-grid"
-import HouseBadge from "@/components/house-element/house-bedge"
+import HouseBadge from "@/components/house-element/house-badge"
 import HouseCarousel from "@/components/house-element/house-carousel"
 import HouseCategory from "@/components/house-element/house-category"
 import { Button } from "@/components/ui/button"

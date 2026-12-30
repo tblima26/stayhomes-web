@@ -11,7 +11,7 @@ import {
   SheetTrigger,
 } from "../ui/sheet"
 
-export default function LogoDrower() {
+export default function LogoDrawer() {
   return (
     <div>
       <div className="block sm:hidden">

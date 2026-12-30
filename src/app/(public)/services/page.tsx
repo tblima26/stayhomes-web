@@ -1,7 +1,7 @@
 import Header from "@/components/banner/header"
 import { ElementGrid } from "@/components/element-grid"
 import ServiceContact from "@/components/service/service-contact"
-import ServiceCard from "@/components/service/servuce-card"
+import ServiceCard from "@/components/service/service-card"
 import {
   Accordion,
   AccordionContent,
